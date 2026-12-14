@@ -1,12 +1,12 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
-import { buildPlaza, buildRoom, blobShadow } from './world.js?v=202612141024';
-import { buildCharacter } from './character.js?v=202612141024';
-import { Controller } from './controller.js?v=202612141024';
-import { Hud } from './hud.js?v=202612141024';
-import { Npc } from './npc.js?v=202612141024';
-import { initMedia, openVideo } from './media.js?v=202612141024';
-import { initLightbox, openLightbox, closeLightbox } from './lightbox.js?v=202612141024';
-import { t, pick } from './i18n.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
+import { buildPlaza, buildRoom, blobShadow } from './world.js?v=202612141202';
+import { buildCharacter } from './character.js?v=202612141202';
+import { Controller } from './controller.js?v=202612141202';
+import { Hud } from './hud.js?v=202612141202';
+import { Npc } from './npc.js?v=202612141202';
+import { initMedia, openVideo } from './media.js?v=202612141202';
+import { initLightbox, openLightbox, closeLightbox } from './lightbox.js?v=202612141202';
+import { t, pick } from './i18n.js?v=202612141202';
 
 /* ---------------- 狀態 ---------------- */
 const state = {

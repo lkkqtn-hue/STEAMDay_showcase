@@ -1,5 +1,5 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
-import { buildCharacter } from './character.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
+import { buildCharacter } from './character.js?v=202612141202';
 
 /* 角色分工 */
 const ROLE = {

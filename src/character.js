@@ -1,5 +1,5 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
-import { logoMaterial } from './logo.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
+import { logoMaterial } from './logo.js?v=202612141202';
 
 /* ───────────────────────── 配色 ─────────────────────────
    校服：淺藍短袖襯衫、中央紅白藍直條、海軍藍短褲／百褶裙、

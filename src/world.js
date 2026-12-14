@@ -1,6 +1,6 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
-import { buildCenterpiece, hallPoster, placeholderCard } from './exhibits.js?v=202612141024';
-import { logoMaterial } from './logo.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
+import { buildCenterpiece, hallPoster, placeholderCard } from './exhibits.js?v=202612141202';
+import { logoMaterial } from './logo.js?v=202612141202';
 
 /* =====================================================================
    STEAM DAY 虛擬展覽 —— 廣場與展館的場景美術

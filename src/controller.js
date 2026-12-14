@@ -1,4 +1,4 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
 
 const STEP = Math.PI / 4;
 

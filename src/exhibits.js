@@ -1,4 +1,4 @@
-import * as THREE from '../vendor/three.module.js?v=202612141024';
+import * as THREE from '../vendor/three.module.js?v=202612141202';
 
 /* =====================================================================
    STEAM DAY 展館美術：主題展品、大螢幕海報、相片待上載卡
@@ -128,10 +128,6 @@ export function hallPoster(zone) {
   g.font = '800 156px ' + CJK;
   g.fillText(zone.grade, 200, 420);
 
-  g.font = '700 34px ' + CJK;
-  g.fillStyle = 'rgba(255,255,255,.82)';
-  g.fillText('2026-2027', 200, 56);
-
   g.textAlign = 'left';
   g.fillStyle = zone.color;
   g.font = '800 220px ' + CJK;
@@ -152,13 +148,6 @@ export function hallPoster(zone) {
   g.font = '700 46px ' + CJK;
   g.fillText('活動花絮待上載', 504, 646);
 
-  g.fillStyle = 'rgba(43,43,51,.62)';
-  g.font = '500 30px ' + CJK;
-  g.fillText(zone.date + '　·　' + zone.venue + '　·　組長：' + zone.teacher, 504, 782);
-
-  g.fillStyle = 'rgba(43,43,51,.42)';
-  g.font = '500 26px ' + CJK;
-  g.fillText(zone.programme, 504, 828);
 
   const tex = texture(cv);
   posterCache.set(zone.id, tex);
